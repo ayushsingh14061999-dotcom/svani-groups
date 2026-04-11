@@ -110,8 +110,190 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Services, Why Us, Footer sections remain the same as before */}
-      {/* ... (I kept them short for brevity - use your previous working version) */}
+      {/* Services Section */}
+      <section id="services" className="py-16 md:py-24 bg-white">
+        <div className="max-w-7xl mx-auto px-5 sm:px-6">
+          <div className="text-center mb-12 md:mb-16">
+            <span className="inline-block px-4 py-1 bg-emerald-100 text-emerald-700 rounded-full text-sm font-medium mb-4">
+              Our Expertise
+            </span>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4 text-gray-900">
+              Premium Services for Your Home
+            </h2>
+            <p className="text-base md:text-lg text-gray-600 max-w-md mx-auto">
+              From deep cleaning to complete construction — we handle it all with perfection.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+            <div className="bg-white border border-gray-400 rounded-3xl overflow-hidden">
+              <img src="/assets/cleaning.jpg" alt="Deep Cleaning" className="w-full h-52 md:h-56 object-cover" />
+              <div className="p-6 md:p-8">
+                <h3 className="text-xl md:text-2xl font-semibold mb-3 text-gray-900">Deep Cleaning</h3>
+                <p className="text-gray-600 text-sm md:text-base">Thorough, professional cleaning that restores your space to pristine condition.</p>
+              </div>
+            </div>
+
+            <div className="bg-white border border-gray-400 rounded-3xl overflow-hidden">
+              <img src="/assets/tiling.jpg" alt="Tiling & Epoxy Grouting" className="w-full h-52 md:h-56 object-cover" />
+              <div className="p-6 md:p-8">
+                <h3 className="text-xl md:text-2xl font-semibold mb-3 text-gray-900">Tiling & Epoxy Grouting</h3>
+                <p className="text-gray-600 text-sm md:text-base">Expert ceramic, vitrified & epoxy grouting for lasting beauty and hygiene.</p>
+              </div>
+            </div>
+
+            <div className="bg-white border border-gray-400 rounded-3xl overflow-hidden">
+              <img src="/assets/furniture.jpg" alt="Furniture" className="w-full h-52 md:h-56 object-cover" />
+              <div className="p-6 md:p-8">
+                <h3 className="text-xl md:text-2xl font-semibold mb-3 text-gray-900">Furniture & Interiors</h3>
+                <p className="text-gray-600 text-sm md:text-base">Custom furniture solutions and elegant interior enhancements.</p>
+              </div>
+            </div>
+
+            <div className="bg-white border border-gray-400 rounded-3xl overflow-hidden">
+              <img src="/assets/construction.jpg" alt="Construction" className="w-full h-52 md:h-56 object-cover" />
+              <div className="p-6 md:p-8">
+                <h3 className="text-xl md:text-2xl font-semibold mb-3 text-gray-900">Building Construction</h3>
+                <p className="text-gray-600 text-sm md:text-base">Reliable residential and commercial construction with quality materials.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Why Us + Contact Form */}
+      <section id="why-us" className="py-16 md:py-24 bg-[#f8faf5]">
+        <div className="max-w-7xl mx-auto px-5 sm:px-6">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-start">
+            <div>
+              <span className="inline-block px-4 py-1 bg-emerald-100 text-emerald-700 rounded-full text-sm font-medium mb-6">
+                Why Choose SVANI GROUPS
+              </span>
+              <h2 className="text-3xl md:text-4xl font-bold leading-tight mb-8 text-gray-900">
+                Trusted Professionals Since 2019
+              </h2>
+
+              <div className="space-y-8">
+                <div className="flex gap-6">
+                  <div className="w-12 h-12 bg-emerald-100 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">👷</div>
+                  <div>
+                    <h4 className="font-semibold text-xl mb-2 text-gray-900">150+ Skilled Team</h4>
+                    <p className="text-gray-600">Dedicated workers and 5+ experienced engineers ensuring top-quality results.</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-6">
+                  <div className="w-12 h-12 bg-emerald-100 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">🏆</div>
+                  <div>
+                    <h4 className="font-semibold text-xl mb-2 text-gray-900">Quality Guaranteed</h4>
+                    <p className="text-gray-600">Premium materials, meticulous execution, and clean handover every time.</p>
+                  </div>
+                </div>
+
+                <div className="flex gap-6">
+                  <div className="w-12 h-12 bg-emerald-100 rounded-2xl flex items-center justify-center text-3xl flex-shrink-0">📍</div>
+                  <div>
+                    <h4 className="font-semibold text-xl mb-2 text-gray-900">Bengaluru Based</h4>
+                    <p className="text-gray-600">
+                      Site No 261/22 LIG, 5th Phase, Yelahanka New Town, Bengaluru, Karnataka 560064
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div id="contact" className="bg-white rounded-3xl shadow-xl p-6 md:p-10">
+              <h3 className="text-2xl md:text-3xl font-semibold mb-8 text-gray-900">
+                Tell us about your project
+              </h3>
+
+              {submitStatus === 'success' ? (
+                <div className="text-center py-12">
+                  <div className="text-5xl mb-4">✅</div>
+                  <h4 className="text-2xl font-semibold text-gray-900 mb-2">Thank You!</h4>
+                  <p className="text-gray-600">Your request has been received successfully.</p>
+                  <p className="text-emerald-600 mt-2">Our team will contact you within 24 hours.</p>
+                  <button 
+                    onClick={() => setSubmitStatus('idle')}
+                    className="mt-8 px-6 py-3 text-emerald-600 hover:text-emerald-700 font-medium border border-emerald-600 rounded-full"
+                  >
+                    Submit Another Request
+                  </button>
+                </div>
+              ) : (
+                <form onSubmit={handleSubmit} className="space-y-6">
+                  <div>
+                    <label className="block text-sm font-medium mb-2 text-gray-700">Full Name <span className="text-red-500">*</span></label>
+                    <input
+                      type="text"
+                      required
+                      value={formData.name}
+                      onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                      className="w-full px-5 py-4 border border-gray-200 rounded-2xl focus:outline-none focus:border-emerald-500 text-gray-900"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-sm font-medium mb-2 text-gray-700">Phone Number <span className="text-red-500">*</span></label>
+                    <input
+                      type="tel"
+                      required
+                      value={formData.phone}
+                      onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
+                      className="w-full px-5 py-4 border border-gray-200 rounded-2xl focus:outline-none focus:border-emerald-500 text-gray-900"
+                    />
+                  </div>
+
+                  <div>
+                    <label className="block text-sm font-medium mb-2 text-gray-700">Work Required <span className="text-red-500">*</span></label>
+                    <select
+                      required
+                      value={formData.work}
+                      onChange={(e) => setFormData({ ...formData, work: e.target.value })}
+                      className="w-full px-5 py-4 border border-gray-200 rounded-2xl focus:outline-none focus:border-emerald-500 text-gray-900"
+                    >
+                      <option value="">Select Service</option>
+                      <option value="Deep Cleaning">Deep Cleaning</option>
+                      <option value="Tiling & Epoxy Grouting">Tiling & Epoxy Grouting</option>
+                      <option value="Furniture & Interiors">Furniture & Interiors</option>
+                      <option value="Building Construction">Building Construction</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label className="block text-sm font-medium mb-2 text-gray-700">Email (optional)</label>
+                    <input
+                      type="email"
+                      value={formData.email}
+                      onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+                      className="w-full px-5 py-4 border border-gray-200 rounded-2xl focus:outline-none focus:border-emerald-500 text-gray-900"
+                    />
+                  </div>
+
+                  <button
+                    type="submit"
+                    disabled={isSubmitting}
+                    className="w-full bg-emerald-600 hover:bg-emerald-700 disabled:bg-gray-400 text-white py-5 rounded-2xl font-semibold text-lg transition"
+                  >
+                    {isSubmitting ? "Submitting..." : "Submit Request →"}
+                  </button>
+                </form>
+              )}
+
+              {submitStatus === 'error' && (
+                <p className="text-red-600 text-center mt-4">Failed to submit. Please try again.</p>
+              )}
+
+              {submitStatus !== 'success' && (
+                <p className="text-center text-xs text-gray-500 mt-6">
+                  Our team will contact you within 24 hours
+                </p>
+              )}
+            </div>
+          </div>
+        </div>
+      </section>
 
       {/* Footer */}
       <footer className="bg-emerald-900 text-emerald-100 py-12">
