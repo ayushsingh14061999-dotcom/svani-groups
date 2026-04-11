@@ -25,7 +25,7 @@ export default function Home() {
     setSubmitStatus('idle');
 
     try {
-      const response = await fetch('YOUR_FORMSPREE_ENDPOINT_HERE', {
+      const response = await fetch('https://formspree.io/f/xreondng', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData),
