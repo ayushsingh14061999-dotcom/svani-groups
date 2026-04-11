@@ -4,9 +4,6 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'SVANI GROUPS | Premium Deep Cleaning, Tiling & Construction',
   description: 'Expert deep cleaning, tiling, epoxy grouting, furniture & building construction in Bengaluru since 2019.',
-  icons: {
-    icon: '/assets/logo.png',
-  },
 };
 
 export default function RootLayout({

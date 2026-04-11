@@ -1,27 +1,11 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
 
 body {
   font-family: 'Inter', system_ui, sans-serif;
 }
 
 .hero-bg {
-  background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('/assets/hero.jpg');
   background-size: cover;
   background-position: center;
-  background-attachment: fixed;
-}
-
-.service-card {
-  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.service-card:hover {
-  transform: translateY(-12px);
-  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.15);
-}
-
-.accent-green {
-  color: #4ade80;
+  background-repeat: no-repeat;
 }
