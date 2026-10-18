@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 
 export default function Home() {
   const [formData, setFormData] = useState({
@@ -48,10 +49,19 @@ export default function Home() {
     <>
       {/* Navbar */}
       <nav className="bg-white border-b border-gray-100 fixed w-full z-50">
-        <div className="max-w-7xl mx-auto px-5 sm:px-6 py-4 flex justify-between items-center">
+        <div className="max-w-7xl mx-auto px-5 sm:px-6 py-3 flex justify-between items-center">
+          {/* Scaled up logo size */}
           <div className="flex items-center">
-            <span className="font-bold text-2xl tracking-tight text-gray-900">SVANI</span>
-            <span className="font-medium text-emerald-600 ml-1">GROUPS</span>
+            <a href="#" className="flex items-center">
+              <Image 
+                src="/logo.png" 
+                alt="SVANI GROUPS Logo" 
+                width={260} 
+                height={90} 
+                priority 
+                className="object-contain h-20 w-auto"
+              />
+            </a>
           </div>
 
           <div className="hidden md:flex items-center gap-8 text-sm font-medium text-gray-700">
@@ -297,9 +307,16 @@ export default function Home() {
 
       {/* Footer */}
       <footer className="bg-emerald-900 text-emerald-100 py-12">
-        <div className="max-w-7xl mx-auto px-6 text-center">
-          <div className="flex items-center justify-center gap-3 mb-6">
-            <span className="font-bold text-2xl text-white">SVANI GROUPS</span>
+        <div className="max-w-7xl mx-auto px-6 text-center flex flex-col items-center">
+          {/* Footer Logo - Clean white card badge matching header logo */}
+          <div className="mb-6 bg-white px-6 py-3 rounded-2xl shadow-md inline-flex items-center justify-center">
+            <Image 
+              src="/logo.png" 
+              alt="SVANI GROUPS Logo" 
+              width={260} 
+              height={90} 
+              className="object-contain h-16 w-auto"
+            />
           </div>
           
           <p className="text-sm mb-4">
