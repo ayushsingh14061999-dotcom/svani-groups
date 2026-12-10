@@ -48,26 +48,26 @@ export default function Home() {
   return (
     <>
       {/* Navbar */}
+      {/* Navbar */}
       <nav className="bg-white border-b border-gray-100 fixed w-full z-50">
-        <div className="max-w-7xl mx-auto px-5 sm:px-6 py-3 flex justify-between items-center">
-          {/* Scaled up logo size */}
+        <div className="max-w-7xl mx-auto px-5 sm:px-6 py-2 flex justify-between items-center">
           <div className="flex items-center">
             <a href="#" className="flex items-center">
               <Image 
                 src="/logo.png" 
                 alt="SVANI GROUPS Logo" 
-                width={260} 
-                height={90} 
+                width={180} 
+                height={62} 
                 priority 
-                className="object-contain h-20 w-auto"
+                className="object-contain h-14 w-auto"
               />
             </a>
           </div>
 
           <div className="hidden md:flex items-center gap-8 text-sm font-medium text-gray-700">
-            <a href="#services" className="hover:text-emerald-600 transition">Services</a>
-            <a href="#why-us" className="hover:text-emerald-600 transition">Why Us</a>
-            <a href="#contact" className="hover:text-emerald-600 transition">Contact</a>
+            <a href="#services" className="hover:text-emerald-600 transition"><b>Services</b></a>
+            <a href="#why-us" className="hover:text-emerald-600 transition"><b>Why Us</b></a>
+            <a href="#contact" className="hover:text-emerald-600 transition"><b>Contact</b></a>
           </div>
         </div>
       </nav>
